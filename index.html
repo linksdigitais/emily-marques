@@ -68,8 +68,8 @@ nav .btn{min-height:40px;padding:0 18px;font-size:14px}
 <div class="cta"><a class="btn" href="#projetos">Conhecer meus projetos</a><a class="btn l" href="#etapas">Como funciona</a></div>
 </div>
 <div class="arches">
-<img src="img/ac1.jpg" alt="Projeto de studio com marcenaria em madeira e iluminação indireta">
-<div><img src="img/sf2.jpg" alt="Sala de jantar com cristaleira iluminada"><img src="img/ma1.jpg" alt="Quarto de casal com painel de madeira e luz suave"></div>
+<img src="img/pit1.jpg" alt="Sala integrada com marcenaria planejada">
+<div><img src="img/terra1.jpg" alt="Quarto em tons terrosos"><img src="img/viver4.jpg" alt="Sala de estar integrada"></div>
 </div>
 </div>
 </header>
@@ -229,6 +229,7 @@ dialog::backdrop{background:#2a1b15b3;backdrop-filter:blur(4px)}
 <div class="inv">
 <div class="price">
 <span class="badge" id="badge" hidden></span>
+<p id="nota" hidden style="margin:0 0 14px;font-size:15px;color:var(--soft);font-style:italic"></p>
 <div class="de" id="de"></div>
 <div class="val" id="val"></div>
 <div class="par" id="par"></div>
@@ -269,7 +270,7 @@ footer{padding:26px 0;text-align:center;font-size:13px;color:var(--soft);backgro
 
 <script>
 {
-const CFGS={geral:{preco:700,parc:70,de:null,selo:''},especial:{preco:350,parc:35,de:700,selo:'Você está recebendo um desconto especial de 50%'}};
+const CFGS={geral:{preco:700,parc:70,de:null,selo:''},especial:{preco:350,parc:35,de:700,selo:'Você está recebendo um desconto especial de 50%',nota:'Este é um valor especial que faço para amigos, familiares e pessoas próximas. 💛'}};
 const modo=()=>(/\/especial/.test(location.pathname)||location.hash==='#especial')?'especial':'geral';let CFG=CFGS[modo()];
 const brl=v=>v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
 const $=i=>document.getElementById(i);
@@ -293,16 +294,17 @@ const WHY=[['coin','Direciona o investimento','Você sabe onde vale gastar e ond
 $('why').innerHTML=WHY.map(w=>`<button><svg viewBox="0 0 24 24">${ic[w[0]]}</svg><b>${w[1]}</b><small>${w[2]}</small></button>`).join('');
 
 const PJ=[
-{t:'Studio A.C',c:'Apartamento',d:'Ambiente compacto e integrado, com marcenaria planejada, tons neutros e iluminação indireta para um clima acolhedor e sofisticado.',i:['ac1','ac2','ac3']},
-{t:'Reforma apartamento S.F',c:'Apartamento',d:'Madeira escura, texturas naturais e pontos de verde num estilo rústico contemporâneo, com iluminação estratégica e mobiliário bem planejado.',i:['sf1','sf2','sf3']},
-{t:'Reforma apartamento A.G',c:'Apartamento',d:'Reforma para valorizar a amplitude dos ambientes e modernizar a estética, com paleta elegante, marcenaria planejada e iluminação projetada.',i:['ag1','ag2','ag3']},
-{t:'Quarto de casal M.A',c:'Quarto',d:'Quarto mais acolhedor e contemporâneo: materiais aconchegantes, marcenaria planejada e iluminação integrada para uma atmosfera tranquila.',i:['ma1','ma2','ma3']},
-{t:'Quarto A.L',c:'Quarto',d:'O quarto de uma adolescente encantada pelo rosa: paleta, marcenaria planejada e iluminação pensadas para revelar a sua personalidade.',i:['al1','al2','al3']},
-{t:'Quarto infantil M.A',c:'Quarto',d:'Paleta suave, marcenaria funcional e elementos lúdicos para um quarto delicado, afetivo e organizado.',i:['mi1','mi2','mi3']},
-{t:'Casa Guarajuba',c:'Casa',d:'Um refúgio aconchegante: paleta, mobiliário planejado e iluminação escolhidos com cuidado para um lugar funcional e acolhedor.',i:['gj1','gj2','gj3']},
-{t:'Área gourmet B.V',c:'Casa',d:'Integração entre gastronomia e convivência, com materiais naturais, iluminação e mobiliário funcionais para conforto e elegância.',i:['gb1','gb2','gb3']},
-{t:'Área externa B.V',c:'Casa',d:'Lazer e contemplação em torno da piscina, com iluminação noturna que valoriza os reflexos e cria uma atmosfera acolhedora.',i:['bv1','bv2']},
-{t:'Outros projetos',c:'Outros',d:'Uma seleção de outros ambientes: salas, quartos, banheiro e espaços comerciais.',i:['o1','o2','o3','o4','o5','o6','o7']}];
+{t:'Quarto Terra',c:'Casa Guarajuba',d:'Tons terrosos, madeira e texturas naturais para um quarto de praia acolhedor e sereno.',i:['terra1', 'terra2', 'terra3', 'terra4', 'terra5']},
+{t:'Quarto Mar',c:'Casa Guarajuba',d:'Azuis profundos e madeira quente: um quarto que traz o mar para dentro de casa.',i:['mar1', 'mar2', 'mar3', 'mar4']},
+{t:'Quarto Brisa',c:'Casa Guarajuba',d:'Leve e versátil, com duas opções de layout: camas de solteiro separadas ou cama de casal.',i:['brisa1', 'brisa2', 'brisa3', 'brisa4', 'brisa5', 'brisa6', 'brisa7', 'brisa8']},
+{t:'Sala Viver',c:'Casa Guarajuba',d:'Estar, jantar e cozinha integrados, pensados para receber a família e os amigos.',i:['viver1', 'viver2', 'viver3', 'viver4', 'viver5']},
+{t:'Casa Pituba · Nosso Cantinho',c:'Apartamento',d:'Sala integrada com marcenaria planejada, iluminação acolhedora e cada centímetro bem aproveitado.',i:['pit1', 'pit2', 'pit3', 'pit4', 'pit5', 'pit6', 'pit7', 'pit8']},
+{t:'Studio Paula',c:'Apartamento',d:'Studio compacto com marcenaria verde Jade e Carvalho, cozinha completa e mesa redonda para quatro.',i:['pa_s55', 'pa_s1', 'pa_s3', 'pa_s4', 'pa_s51', 'pa_s7', 'pa_s8', 'pa_s66', 'pa_s2', 'pa_s9']},
+{t:'Quarto Mariana',c:'Quarto infantil',d:'Um quarto delicado e afetivo, em tons rosados, com berço, marcenaria funcional e muito encanto.',i:['mari1', 'mari2', 'mari3', 'mari4', 'mari5', 'mari6', 'mari7']},
+{t:'Banheiro Joana',c:'Banheiro',d:'Banheiro claro e elegante, com bancada, nichos e detalhes em dourado.',i:['ban1', 'ban2', 'ban3', 'ban4', 'ban5']},
+{t:'Recepção',c:'Clínica Joana Rabelo',d:'Recepção acolhedora para uma clínica infantil, com curvas suaves e madeira natural.',i:['rec1', 'rec2', 'rec3', 'rec4', 'rec5', 'rec6', 'rec7', 'rec8', 'rec9']},
+{t:'Sala de reunião',c:'Clínica Joana Rabelo',d:'Sala de reunião clara e funcional, com mesa ampla e marcenaria sob medida.',i:['reu1', 'reu2']},
+{t:'Sala Joana',c:'Clínica Joana Rabelo',d:'Sala de atendimento com mesa de mármore, ripados e iluminação suave.',i:['sj1', 'sj2', 'sj3', 'sj4', 'sj5', 'sj6']}];
 let f='Todos';
 const cats=['Todos',...new Set(PJ.map(p=>p.c))];
 const drawF=()=>{$('filt').innerHTML=cats.map(c=>`<button class="${c===f?'on':''}" data-c="${c}">${c}</button>`).join('');
@@ -320,14 +322,14 @@ $('lp').onclick=()=>go(-1);$('ln').onclick=()=>go(1);$('x').onclick=()=>dlg.clos
 dlg.addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1)});
 dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
 
-const ENT=[['Projeto de interiores','Ambientes funcionais e bonitos, com soluções personalizadas para o seu jeito de viver.','ma2'],
-['Layout de mobiliário','Distribuição inteligente dos móveis para aproveitar ao máximo cada espaço.','ac2'],
-['Imagens 3D realistas','Modelagem fiel ao projeto, para você ver o ambiente pronto antes de executar.','gj1'],
-['Planta baixa humanizada','O projeto com cores e texturas, fácil de entender mesmo para quem não é da área.','ag2'],
-['Planta baixa técnica','Desenho com cotas, especificações e indicações, para a obra sair com precisão.','sf3'],
-['Consultoria de iluminação','Pontos de luz, luminárias e efeitos escolhidos para valorizar o espaço.','gb2'],
-['Projeto de marcenaria','Móveis sob medida, materiais e revestimentos, facilitando o orçamento e a execução.','al1'],
-['Guia de projeto','Um guia prático, em site, com as sugestões de móveis, luminárias e objetos e os links de compra.','mi3']];
+const ENT=[['Projeto de interiores','Ambientes funcionais e bonitos, com soluções personalizadas para o seu jeito de viver.','terra2'],
+['Layout de mobiliário','Distribuição inteligente dos móveis para aproveitar ao máximo cada espaço.','pit5'],
+['Imagens 3D realistas','Modelagem fiel ao projeto, para você ver o ambiente pronto antes de executar.','brisa2'],
+['Planta baixa humanizada','O projeto com cores e texturas, fácil de entender mesmo para quem não é da área.','pa_s55'],
+['Planta baixa técnica','Desenho com cotas, especificações e indicações, para a obra sair com precisão.','rec4'],
+['Consultoria de iluminação','Pontos de luz, luminárias e efeitos escolhidos para valorizar o espaço.','sj3'],
+['Projeto de marcenaria','Móveis sob medida, materiais e revestimentos, facilitando o orçamento e a execução.','pa_s7'],
+['Guia de projeto','Um guia prático, em site, com as sugestões de móveis, luminárias e objetos e os links de compra.','mari4']];
 let et=0;
 const drawE=()=>{$('tabs').innerHTML=ENT.map((e,k)=>`<button class="${k===et?'on':''}" data-e="${k}">${e[0]}<span>${k===et?'→':''}</span></button>`).join('');
 const e=ENT[et];$('pi').src=`img/${e[2]}.jpg`;$('pi').alt=e[0];$('pt').textContent=e[0];$('pd').textContent=e[1]};
@@ -350,7 +352,7 @@ drawS();document.querySelector('.mode').onclick=e=>{const b=e.target.closest('[d
 
 let q=1;
 const drawP=()=>{$('qtd').textContent=q;$('val').textContent=brl(CFG.preco);$('par').textContent=`por ambiente, ou 12x de ${brl(CFG.parc)} no cartão`;
-$('de').textContent=CFG.de?`de ${brl(CFG.de)} por ambiente`:'';$('badge').hidden=!CFG.de;$('badge').textContent=CFG.selo;$('tag').textContent=CFG.de?'Proposta com valor especial · arquitetura e interiores':'Proposta comercial · arquitetura e interiores';
+$('de').textContent=CFG.de?`de ${brl(CFG.de)} por ambiente`:'';$('badge').hidden=!CFG.de;$('badge').textContent=CFG.selo;$('nota').hidden=!CFG.nota;$('nota').textContent=CFG.nota||'';$('tag').textContent=CFG.de?'Proposta com valor especial · arquitetura e interiores':'Proposta comercial · arquitetura e interiores';
 $('tot').textContent=brl(CFG.preco*q);$('totp').textContent=`ou 12x de ${brl(CFG.parc*q)} no cartão`;
 $('menos').disabled=q<=1;
 $('wa').href='https://wa.me/5571991093554?text='+encodeURIComponent(`Oi, Emily! Vi a sua proposta e quero conversar sobre um projeto de ${q} ambiente${q>1?'s':''}.`)};
