@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emily Marques · Arquitetura e Interiores</title>
+<meta name="claude:search" content="Proposta comercial interativa de arquitetura e interiores: apresentação da arquiteta, projetos desenvolvidos, o que o cliente recebe, etapas e prazos, e uma calculadora de investimento por ambiente. Visual claro em tons de rosé, bege e marrom, com arcos e fotos de projetos 3D. Também chamado de portfólio, orçamento ou proposta de projeto.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..600;1,6..96,400..500&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f3ebe6,#231a16);--rose:light-dark(#e8d8d1,#30241f);--sand:light-dark(#d9c2b4,#4a382f);--ink:light-dark(#4b3128,#f1e6df);--soft:light-dark(#7d6257,#c9b5aa);--acc:light-dark(#a4705a,#d8a48c);--card:light-dark(#fbf7f4,#2c211c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 'DM Sans',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Bodoni Moda',Georgia,serif;font-weight:500;line-height:1.08;margin:0}
+h2{font-size:clamp(32px,5vw,50px)}h2 i,h1 i{font-weight:400}
+p{margin:0}a{color:inherit}
+.w{max-width:1180px;margin:0 auto;padding:0 22px}
+section{padding:88px 0}
+.lead{color:var(--soft);max-width:56ch;margin-top:14px}
+img{display:block;max-width:100%}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 26px;border-radius:999px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:600;border:0;cursor:pointer;font:600 15.5px 'DM Sans',sans-serif}
+.btn.l{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.btn:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid color-mix(in srgb,var(--sand) 60%,transparent)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.mono{font-family:'Bodoni Moda',serif;font-size:22px;letter-spacing:.02em;text-decoration:none}
+.mono small{font-family:'DM Sans';font-size:12px;color:var(--soft);margin-left:8px;letter-spacing:.06em}
+.links{display:flex;gap:22px;font-size:14.5px}.links a{text-decoration:none;color:var(--soft)}.links a:hover{color:var(--ink)}
+@media(max-width:820px){.links{display:none}}
+@media(max-width:560px){.mono small{display:none}nav .btn{white-space:nowrap}}
+nav .btn{min-height:40px;padding:0 18px;font-size:14px}
+</style>
+<nav><div class="w">
+<a class="mono" href="#inicio">Emily Marques<small>arquitetura e interiores</small></a>
+<div class="links"><a href="#sobre">Sobre</a><a href="#projetos">Projetos</a><a href="#entrega">O que você recebe</a><a href="#etapas">Etapas</a><a href="#investimento">Investimento</a></div>
+<a class="btn" href="#investimento">Ver valores</a>
+</div></nav>
+
+<style>
+.hero{position:relative;padding:56px 0 80px;overflow:hidden;background:linear-gradient(180deg,var(--rose),var(--bg))}
+.hero .w{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:44px;align-items:center}
+.hero h1{font-size:clamp(50px,8vw,96px)}
+.hero .tag{font-size:14px;color:var(--acc);font-weight:600;margin-bottom:18px}
+.hero .lead{font-size:18px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.arches{display:grid;grid-template-columns:1.15fr 1fr;gap:14px;height:min(560px,70vw)}
+.arches img{width:100%;height:100%;object-fit:cover;border-radius:999px 999px 18px 18px;box-shadow:0 22px 50px -30px #4b312880}
+.arches div{display:grid;gap:14px;grid-template-rows:1fr 1fr}
+.arches div img{border-radius:18px}
+.wave{position:absolute;inset:auto -10% -40px auto;width:60%;height:160px;border-radius:50%;background:var(--sand);opacity:.35;filter:blur(2px);pointer-events:none}
+@media(max-width:820px){.hero .w{grid-template-columns:1fr}.arches{height:440px}}
+</style>
+<header class="hero" id="inicio">
+<div class="wave"></div>
+<div class="w">
+<div>
+<p class="tag" id="tag">Proposta comercial · arquitetura e interiores</p>
+<h1>Emily<br><i>Marques</i></h1>
+<p class="lead">Projetos de interiores pensados com carinho, do primeiro esboço ao guia de compras, para você ver o seu espaço pronto antes de começar a obra.</p>
+<div class="cta"><a class="btn" href="#projetos">Conhecer meus projetos</a><a class="btn l" href="#etapas">Como funciona</a></div>
+</div>
+<div class="arches">
+<img src="img/ac1.jpg" alt="Projeto de studio com marcenaria em madeira e iluminação indireta">
+<div><img src="img/sf2.jpg" alt="Sala de jantar com cristaleira iluminada"><img src="img/ma1.jpg" alt="Quarto de casal com painel de madeira e luz suave"></div>
+</div>
+</div>
+</header>
+
+<style>
+#sobre .w.a{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:56px;align-items:center}
+.logo{aspect-ratio:1;border-radius:50%;overflow:hidden;max-width:340px;box-shadow:0 0 0 14px var(--card),0 30px 60px -30px #4b312870}
+.logo img{width:100%;height:100%;object-fit:cover}
+#sobre h2 i{color:var(--acc)}
+#sobre p.t{margin-top:18px;max-width:60ch}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.facts span{background:var(--card);border:1px solid var(--sand);border-radius:999px;padding:8px 16px;font-size:14px}
+.mvv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:56px}
+.mvv div{background:var(--rose);border-radius:160px 160px 22px 22px;padding:48px 26px 30px;text-align:center}
+.mvv h3{font-size:26px;font-style:italic;margin-bottom:12px}
+.mvv p{font-size:15px;color:var(--soft)}
+@media(max-width:820px){#sobre .w.a{grid-template-columns:1fr}.logo{max-width:220px}.mvv{grid-template-columns:1fr}}
+</style>
+<section id="sobre"><div class="w a">
+<div class="logo"><img src="img/logo.jpg" alt="Monograma EM de Emily Marques"></div>
+<div>
+<h2>Olá! <i>Sou a Emily.</i></h2>
+<p class="t">Sou graduanda de Arquitetura e Urbanismo na UFBA e trabalho há bastante tempo em escritório de arquitetura especializado, com projetos residenciais e comerciais. Meu propósito é transformar espaços unindo funcionalidade, estética e bem-estar, com soluções criativas, acessíveis e pensadas para cada pessoa.</p>
+<p class="t">Como estou no começo da minha trajetória profissional, ofereço meus serviços com valores abaixo do mercado, sem abrir mão do cuidado em cada detalhe.</p>
+<div class="facts"><span>Arquitetura e Urbanismo · UFBA</span><span>Residencial e comercial</span><span>Atendimento presencial ou a distância</span></div>
+</div>
+</div>
+<div class="w"><div class="mvv">
+<div><h3>Missão</h3><p>Transformar espaços através do design de interiores, unindo estética, funcionalidade e acolhimento, sempre respeitando a identidade de quem vai morar ali.</p></div>
+<div><h3>Visão</h3><p>Entregar projetos criativos e humanizados, que inspirem bem-estar e qualidade de vida, por uma arquitetura mais acessível.</p></div>
+<div><h3>Valores</h3><p>Empatia para entender cada cliente, comprometimento em cada detalhe e transparência em todas as etapas.</p></div>
+</div></div>
+</section>
+
+<style>
+#porque{background:var(--rose)}
+.why{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:40px}
+.why button{all:unset;cursor:pointer;background:var(--card);border-radius:20px;padding:22px;min-height:150px;display:flex;flex-direction:column;gap:10px;transition:transform .25s,box-shadow .25s}
+.why button:hover,.why button[aria-expanded=true]{transform:translateY(-4px);box-shadow:0 18px 40px -26px #4b312880}
+.why b{font-family:'Bodoni Moda',serif;font-weight:500;font-size:20px;line-height:1.2}
+.why small{font-size:14.5px;color:var(--soft)}
+.why svg{width:30px;height:30px;stroke:var(--acc);fill:none;stroke-width:1.6}
+@media(max-width:900px){.why{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section id="porque"><div class="w">
+<h2>Por que investir <i>em um projeto?</i></h2>
+<p class="lead">Um bom projeto costuma custar menos de 3% do valor da obra, e é ele que evita os gastos que ninguém planejou.</p>
+<div class="why" id="why"></div>
+</div></section>
+
+<style>
+.filt{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.filt button{min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--sand);background:transparent;color:var(--ink);font:500 14.5px 'DM Sans';cursor:pointer}
+.filt button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:30px}
+.pj{all:unset;cursor:pointer;display:block}
+.pj .ph{aspect-ratio:4/5;border-radius:999px 999px 20px 20px;overflow:hidden;background:var(--rose)}
+.pj img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.pj:hover img{transform:scale(1.05)}
+.pj h3{font-size:23px;margin-top:14px}
+.pj p{font-size:14px;color:var(--soft);margin-top:4px}
+.pj:focus-visible .ph{outline:3px solid var(--acc);outline-offset:3px}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+</style>
+<section id="projetos"><div class="w">
+<h2>Projetos <i>desenvolvidos</i></h2>
+<p class="lead">Alguns dos espaços que tive o prazer de criar. Toque em um projeto para ver as imagens.</p>
+<div class="filt" id="filt"></div>
+<div class="grid" id="grid"></div>
+</div></section>
+
+<style>
+dialog{border:0;padding:0;border-radius:24px;max-width:min(1040px,94vw);width:100%;background:var(--card);color:var(--ink);box-shadow:0 40px 90px -30px #0008}
+dialog::backdrop{background:#2a1b15b3;backdrop-filter:blur(4px)}
+.lb{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}
+.car{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;background:#1b1310}
+.car::-webkit-scrollbar{display:none}
+.car img{flex:0 0 100%;width:100%;aspect-ratio:4/3;object-fit:cover;scroll-snap-align:start}
+.lbt{padding:30px 28px;display:flex;flex-direction:column;gap:14px}
+.lbt h3{font-size:30px}.lbt p{color:var(--soft);font-size:15.5px}
+.lbn{display:flex;gap:10px;margin-top:auto}
+.lbn button,.x{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--sand);background:var(--bg);color:var(--ink);font-size:20px;cursor:pointer}
+.x{position:absolute;top:12px;right:12px;z-index:2}
+.cnt{font-size:13px;color:var(--soft)}
+@media(max-width:760px){.lb{grid-template-columns:1fr}}
+</style>
+<dialog id="dlg"><button class="x" id="x" aria-label="Fechar">×</button><div class="lb"><div class="car" id="car"></div><div class="lbt"><h3 id="lt"></h3><p id="ld"></p><span class="cnt" id="lc"></span><div class="lbn"><button id="lp" aria-label="Imagem anterior">‹</button><button id="ln" aria-label="Próxima imagem">›</button></div></div></div></dialog>
+
+<style>
+#entrega{background:var(--rose)}
+.ent{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:40px;margin-top:40px;align-items:start}
+.tabs{display:flex;flex-direction:column;gap:6px}
+.tabs button{all:unset;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:16px 20px;border-radius:16px;font-weight:500;min-height:24px}
+.tabs button.on{background:var(--card);box-shadow:0 14px 30px -24px #4b312890}
+.tabs button span{color:var(--acc);font-size:20px}
+.pane{background:var(--card);border-radius:28px;overflow:hidden;position:sticky;top:90px}
+.pane img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.pane div{padding:26px 28px 30px}
+.pane h3{font-size:30px;margin-bottom:10px}.pane p{color:var(--soft)}
+@media(max-width:820px){.ent{grid-template-columns:1fr}.pane{position:static}}
+</style>
+<section id="entrega"><div class="w">
+<h2>O que você <i>vai receber</i></h2>
+<p class="lead">Tudo o que precisa para executar o projeto com segurança, explicado de um jeito simples.</p>
+<div class="ent"><div class="tabs" id="tabs"></div><div class="pane" id="pane"><img id="pi" alt=""><div><h3 id="pt"></h3><p id="pd"></p></div></div></div>
+</div></section>
+
+<style>
+.mode{display:inline-flex;background:var(--rose);border-radius:999px;padding:5px;margin-top:26px}
+.mode button{min-height:44px;padding:0 20px;border-radius:999px;border:0;background:transparent;color:var(--ink);font:500 14.5px 'DM Sans';cursor:pointer}
+.mode button.on{background:var(--ink);color:var(--bg)}
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;margin-top:44px;position:relative}
+.steps::before{content:"";position:absolute;top:27px;left:10%;right:10%;height:2px;background:var(--sand)}
+.st{position:relative;text-align:center;padding:0 10px}
+.st .n{width:56px;height:56px;border-radius:50%;margin:0 auto 16px;display:grid;place-items:center;background:var(--card);border:2px solid var(--acc);font-family:'Bodoni Moda';font-size:22px;color:var(--acc);position:relative}
+.st h3{font-size:19px;font-family:'DM Sans';font-weight:600}
+.st p{font-size:14px;color:var(--soft);margin-top:6px}
+.st em{display:inline-block;margin-top:10px;font-style:normal;font-size:13px;background:var(--rose);border-radius:999px;padding:4px 12px}
+.total{margin-top:40px;display:flex;flex-wrap:wrap;align-items:baseline;gap:14px;border-top:1px solid var(--sand);padding-top:24px}
+.total b{font-family:'Bodoni Moda';font-weight:500;font-size:40px;color:var(--acc)}
+@media(max-width:820px){.steps{grid-template-columns:1fr;gap:22px}.steps::before{display:none}.st{text-align:left;display:grid;grid-template-columns:56px 1fr;gap:0 16px}.st .n{margin:0;grid-row:span 3}}
+</style>
+<section id="etapas"><div class="w">
+<h2>Etapas <i>do projeto</i></h2>
+<p class="lead">Perto ou longe, o caminho é o mesmo. Escolha como prefere ser atendido(a):</p>
+<div class="mode" role="tablist"><button class="on" data-m="p" id="m-p">Presencial</button><button data-m="d" id="m-d">A distância</button></div>
+<div class="steps" id="steps"></div>
+<div class="total"><span>Prazo total de entrega</span><b>25 a 30 dias úteis</b><span class="cnt">contados a partir da visita ou do envio das medidas</span></div>
+</div></section>
+
+<style>
+#investimento{background:var(--ink);color:var(--bg)}
+#investimento .lead{color:color-mix(in srgb,var(--bg) 75%,var(--ink))}
+#investimento h2 i{color:var(--sand)}
+.inv{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;margin-top:40px}
+.price{background:var(--bg);color:var(--ink);border-radius:30px;padding:34px}
+.price .de{color:var(--soft);text-decoration:line-through;font-size:18px;min-height:1px}
+.price .val{font-family:'Bodoni Moda';font-size:clamp(46px,7vw,68px);line-height:1;margin:6px 0}
+.price .par{color:var(--soft)}
+.badge{display:inline-block;background:var(--acc);color:#fff;border-radius:999px;padding:5px 14px;font-size:13px;font-weight:600;margin-bottom:16px}
+.calc{display:flex;align-items:center;gap:16px;margin:26px 0 8px;flex-wrap:wrap}
+.calc button{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--sand);background:var(--card);color:var(--ink);font-size:22px;cursor:pointer}
+.calc output{font-family:'Bodoni Moda';font-size:30px;min-width:1.4em;text-align:center}
+.tot{border-top:1px dashed var(--sand);margin-top:18px;padding-top:18px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:baseline}
+.tot b{font-family:'Bodoni Moda';font-weight:500;font-size:34px}
+.inc{background:color-mix(in srgb,var(--bg) 8%,var(--ink));border-radius:30px;padding:34px}
+.inc ol{margin:14px 0 0;padding-left:22px;display:grid;gap:8px}
+.inc li::marker{color:var(--sand);font-family:'Bodoni Moda'}
+.pay{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:26px;font-size:14.5px}
+.pay small{display:block;color:var(--sand);font-size:12.5px;font-weight:600;margin-bottom:2px}
+@media(max-width:820px){.inv{grid-template-columns:1fr}}
+</style>
+<section id="investimento"><div class="w">
+<h2>Investimento <i>por ambiente</i></h2>
+<p class="lead">O valor é por ambiente (por exemplo: um quarto, uma sala, uma cozinha). Escolha quantos ambientes para ver o total.</p>
+<div class="inv">
+<div class="price">
+<span class="badge" id="badge" hidden></span>
+<div class="de" id="de"></div>
+<div class="val" id="val"></div>
+<div class="par" id="par"></div>
+<div class="calc"><span>Ambientes</span><button id="menos" aria-label="Menos um ambiente">−</button><output id="qtd">1</output><button id="mais" aria-label="Mais um ambiente">+</button></div>
+<div class="tot"><span>Total estimado</span><b id="tot"></b></div>
+<p class="par" id="totp" style="margin-top:4px"></p>
+</div>
+<div class="inc">
+<h3 style="font-size:28px">O que está incluso</h3>
+<ol>
+<li>Reunião de alinhamento</li>
+<li>Visita ao local (ou medição guiada a distância)</li>
+<li>Desenhos arquitetônicos (plantas baixas)</li>
+<li>Consultoria de iluminação</li>
+<li>Apresentação realista dos ambientes em 3D</li>
+<li>Guia de projeto com sugestões de compra</li>
+<li>Suporte digital exclusivo todos os dias da semana</li>
+</ol>
+<div class="pay"><div><small>Formas de pagamento</small>Pix, espécie ou cartão de crédito em até 12x</div><div><small>Prazo estimado</small>25 a 30 dias úteis</div></div>
+</div>
+</div>
+</div></section>
+
+<style>
+.end{text-align:center;padding:100px 0;background:linear-gradient(180deg,var(--bg),var(--rose))}
+.end blockquote{font-family:'Bodoni Moda';font-style:italic;font-size:clamp(24px,3.4vw,34px);max-width:30ch;margin:0 auto;line-height:1.3}
+.end .cta{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:34px}
+.contact{display:flex;justify-content:center;flex-wrap:wrap;gap:12px 34px;margin-top:30px;font-size:15px;color:var(--soft)}
+footer{padding:26px 0;text-align:center;font-size:13px;color:var(--soft);background:var(--rose)}
+</style>
+<section class="end" id="contato"><div class="w">
+<blockquote>“Arquitetura é a arte de materializar sonhos e ideias em espaços que contam histórias.”</blockquote>
+<h2 style="margin-top:34px">Seu sonho <i>começa aqui!</i></h2>
+<div class="cta"><a class="btn" id="wa" href="#" target="_blank" rel="noopener">Falar comigo no WhatsApp</a><a class="btn l" href="https://www.instagram.com/arq_mily/" target="_blank" rel="noopener">Ver o Instagram</a></div>
+<div class="contact"><span>WhatsApp (71) 99109-3554</span><span>Instagram @arq_mily</span><span>emilymarques5734@gmail.com</span></div>
+</div></section>
+<footer>Emily Marques · Arquitetura e Interiores · Salvador, Bahia</footer>
+
+<script>
+{
+const CFGS={geral:{preco:700,parc:70,de:null,selo:''},especial:{preco:350,parc:35,de:700,selo:'Você está recebendo um desconto especial de 50%'}};
+const modo=()=>(/\/especial/.test(location.pathname)||location.hash==='#especial')?'especial':'geral';let CFG=CFGS[modo()];
+const brl=v=>v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+const $=i=>document.getElementById(i);
+const ic={
+coin:'<circle cx="12" cy="12" r="8"/><path d="M12 8v8M9.5 10h4a1.5 1.5 0 010 3h-3a1.5 1.5 0 000 3h4"/>',
+shield:'<path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/>',
+leaf:'<path d="M5 19c0-8 6-14 14-14 0 8-6 14-14 14z"/><path d="M5 19l8-8"/>',
+clock:'<circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/>',
+tool:'<path d="M14 6a4 4 0 005 5l-8 8-3-3 8-8z"/><path d="M4 20l3-3"/>',
+home:'<path d="M4 11l8-7 8 7v9H4z"/><path d="M10 20v-5h4v5"/>',
+spark:'<path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M6 18l2.5-2.5M15.5 8.5L18 6"/>',
+target:'<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r=".8"/>'};
+const WHY=[['coin','Direciona o investimento','Você sabe onde vale gastar e onde dá para economizar.'],
+['shield','Evita gastos inesperados','Custos definidos antes da obra começar.'],
+['leaf','Reduz desperdícios','Material comprado na medida certa.'],
+['tool','Obra sem retrabalho','Desenhos claros para cada profissional.'],
+['spark','Soluções inteligentes','Cada centímetro aproveitado, sob medida.'],
+['home','Mais conforto no dia a dia','Um espaço que funciona do jeito que você vive.'],
+['clock','Economiza tempo','Escolhas feitas antes, sem correria na obra.'],
+['target','O resultado que você sonhou','Você vê tudo pronto no 3D antes de executar.']];
+$('why').innerHTML=WHY.map(w=>`<button><svg viewBox="0 0 24 24">${ic[w[0]]}</svg><b>${w[1]}</b><small>${w[2]}</small></button>`).join('');
+
+const PJ=[
+{t:'Studio A.C',c:'Apartamento',d:'Ambiente compacto e integrado, com marcenaria planejada, tons neutros e iluminação indireta para um clima acolhedor e sofisticado.',i:['ac1','ac2','ac3']},
+{t:'Reforma apartamento S.F',c:'Apartamento',d:'Madeira escura, texturas naturais e pontos de verde num estilo rústico contemporâneo, com iluminação estratégica e mobiliário bem planejado.',i:['sf1','sf2','sf3']},
+{t:'Reforma apartamento A.G',c:'Apartamento',d:'Reforma para valorizar a amplitude dos ambientes e modernizar a estética, com paleta elegante, marcenaria planejada e iluminação projetada.',i:['ag1','ag2','ag3']},
+{t:'Quarto de casal M.A',c:'Quarto',d:'Quarto mais acolhedor e contemporâneo: materiais aconchegantes, marcenaria planejada e iluminação integrada para uma atmosfera tranquila.',i:['ma1','ma2','ma3']},
+{t:'Quarto A.L',c:'Quarto',d:'O quarto de uma adolescente encantada pelo rosa: paleta, marcenaria planejada e iluminação pensadas para revelar a sua personalidade.',i:['al1','al2','al3']},
+{t:'Quarto infantil M.A',c:'Quarto',d:'Paleta suave, marcenaria funcional e elementos lúdicos para um quarto delicado, afetivo e organizado.',i:['mi1','mi2','mi3']},
+{t:'Casa Guarajuba',c:'Casa',d:'Um refúgio aconchegante: paleta, mobiliário planejado e iluminação escolhidos com cuidado para um lugar funcional e acolhedor.',i:['gj1','gj2','gj3']},
+{t:'Área gourmet B.V',c:'Casa',d:'Integração entre gastronomia e convivência, com materiais naturais, iluminação e mobiliário funcionais para conforto e elegância.',i:['gb1','gb2','gb3']},
+{t:'Área externa B.V',c:'Casa',d:'Lazer e contemplação em torno da piscina, com iluminação noturna que valoriza os reflexos e cria uma atmosfera acolhedora.',i:['bv1','bv2']},
+{t:'Outros projetos',c:'Outros',d:'Uma seleção de outros ambientes: salas, quartos, banheiro e espaços comerciais.',i:['o1','o2','o3','o4','o5','o6','o7']}];
+let f='Todos';
+const cats=['Todos',...new Set(PJ.map(p=>p.c))];
+const drawF=()=>{$('filt').innerHTML=cats.map(c=>`<button class="${c===f?'on':''}" data-c="${c}">${c}</button>`).join('');
+$('grid').innerHTML=PJ.map((p,k)=>[p,k]).filter(([p])=>f==='Todos'||p.c===f).map(([p,k])=>`<button class="pj" data-k="${k}"><div class="ph"><img src="img/${p.i[0]}.jpg" alt="${p.t}" ></div><h3>${p.t}</h3><p>${p.c} · ${p.i.length} imagens</p></button>`).join('')};
+drawF();
+$('filt').onclick=e=>{const b=e.target.closest('[data-c]');if(b){f=b.dataset.c;drawF()}};
+const dlg=$('dlg'),car=$('car');let cur=null;
+const upd=()=>{const n=Math.round(car.scrollLeft/car.clientWidth);$('lc').textContent=`${n+1} de ${cur.i.length}`};
+$('grid').onclick=e=>{const b=e.target.closest('[data-k]');if(!b)return;cur=PJ[b.dataset.k];
+car.innerHTML=cur.i.map(i=>`<img src="img/${i}.jpg" alt="${cur.t}">`).join('');$('lt').textContent=cur.t;$('ld').textContent=cur.d;
+dlg.showModal();car.scrollLeft=0;upd()};
+car.addEventListener('scroll',()=>cur&&upd(),{passive:true});
+const go=d=>car.scrollBy({left:d*car.clientWidth,behavior:'smooth'});
+$('lp').onclick=()=>go(-1);$('ln').onclick=()=>go(1);$('x').onclick=()=>dlg.close();
+dlg.addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1)});
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+
+const ENT=[['Projeto de interiores','Ambientes funcionais e bonitos, com soluções personalizadas para o seu jeito de viver.','ma2'],
+['Layout de mobiliário','Distribuição inteligente dos móveis para aproveitar ao máximo cada espaço.','ac2'],
+['Imagens 3D realistas','Modelagem fiel ao projeto, para você ver o ambiente pronto antes de executar.','gj1'],
+['Planta baixa humanizada','O projeto com cores e texturas, fácil de entender mesmo para quem não é da área.','ag2'],
+['Planta baixa técnica','Desenho com cotas, especificações e indicações, para a obra sair com precisão.','sf3'],
+['Consultoria de iluminação','Pontos de luz, luminárias e efeitos escolhidos para valorizar o espaço.','gb2'],
+['Projeto de marcenaria','Móveis sob medida, materiais e revestimentos, facilitando o orçamento e a execução.','al1'],
+['Guia de projeto','Um guia prático, em site, com as sugestões de móveis, luminárias e objetos e os links de compra.','mi3']];
+let et=0;
+const drawE=()=>{$('tabs').innerHTML=ENT.map((e,k)=>`<button class="${k===et?'on':''}" data-e="${k}">${e[0]}<span>${k===et?'→':''}</span></button>`).join('');
+const e=ENT[et];$('pi').src=`img/${e[2]}.jpg`;$('pi').alt=e[0];$('pt').textContent=e[0];$('pd').textContent=e[1]};
+drawE();$('tabs').onclick=e=>{const b=e.target.closest('[data-e]');if(b){et=+b.dataset.e;drawE()}};
+
+const ST={p:[['Reunião de alinhamento','Conversamos sobre o seu sonho, as suas necessidades e o seu estilo.','a combinar'],
+['Visita ao local','Levantamento de medidas e fotos do espaço.','a combinar'],
+['Layout','Apresento a distribuição dos móveis para a sua aprovação.','até 10 dias úteis após a visita'],
+['Imagens 3D','Você vê o projeto pronto, com materiais e iluminação.','até 7 dias úteis após o layout'],
+['Entrega final','Projeto executivo, especificações e o guia de projeto.','até 10 dias úteis após o 3D']],
+d:[['Reunião online','Videochamada para entender o seu sonho, as suas necessidades e o seu estilo.','a combinar'],
+['Medição guiada','Te envio um passo a passo simples e você me manda medidas, fotos e um vídeo do espaço.','a combinar'],
+['Layout','Apresento a distribuição dos móveis por videochamada para a sua aprovação.','até 10 dias úteis após as medidas'],
+['Imagens 3D','Você vê o projeto pronto, com materiais e iluminação.','até 7 dias úteis após o layout'],
+['Entrega final','Tudo digital: projeto, especificações e o guia em site com links de compra.','até 10 dias úteis após o 3D']]};
+let md='p';
+const drawS=()=>{$('steps').innerHTML=ST[md].map((s,k)=>`<div class="st"><div class="n">${k+1}</div><h3>${s[0]}</h3><p>${s[1]}</p><em>${s[2]}</em></div>`).join('');
+document.querySelectorAll('.mode button').forEach(b=>b.classList.toggle('on',b.dataset.m===md))};
+drawS();document.querySelector('.mode').onclick=e=>{const b=e.target.closest('[data-m]');if(b){md=b.dataset.m;drawS()}};
+
+let q=1;
+const drawP=()=>{$('qtd').textContent=q;$('val').textContent=brl(CFG.preco);$('par').textContent=`por ambiente, ou 12x de ${brl(CFG.parc)} no cartão`;
+$('de').textContent=CFG.de?`de ${brl(CFG.de)} por ambiente`:'';$('badge').hidden=!CFG.de;$('badge').textContent=CFG.selo;$('tag').textContent=CFG.de?'Proposta com valor especial · arquitetura e interiores':'Proposta comercial · arquitetura e interiores';
+$('tot').textContent=brl(CFG.preco*q);$('totp').textContent=`ou 12x de ${brl(CFG.parc*q)} no cartão`;
+$('menos').disabled=q<=1;
+$('wa').href='https://wa.me/5571991093554?text='+encodeURIComponent(`Oi, Emily! Vi a sua proposta e quero conversar sobre um projeto de ${q} ambiente${q>1?'s':''}.`)};
+$('menos').onclick=()=>{if(q>1){q--;drawP()}};$('mais').onclick=()=>{if(q<10){q++;drawP()}};
+drawP();
+addEventListener('hashchange',()=>{CFG=CFGS[modo()];drawP()});
+}
+</script>
+</body>
+</html>
