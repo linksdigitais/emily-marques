@@ -137,7 +137,7 @@ nav .btn{min-height:40px;padding:0 18px;font-size:14px}
 </style>
 <section id="projetos"><div class="w">
 <h2>Projetos <i>desenvolvidos</i></h2>
-<p class="lead">Alguns dos espaços que tive o prazer de criar. Toque em um projeto para ver as imagens.</p>
+<p class="lead">Alguns dos espaços que tive o prazer de criar. Escolha uma categoria e toque em um projeto para ver as imagens.</p>
 <div class="filt" id="filt"></div>
 <div class="grid" id="grid"></div>
 </div></section>
@@ -294,23 +294,23 @@ const WHY=[['coin','Direciona o investimento','Você sabe onde vale gastar e ond
 $('why').innerHTML=WHY.map(w=>`<button><svg viewBox="0 0 24 24">${ic[w[0]]}</svg><b>${w[1]}</b><small>${w[2]}</small></button>`).join('');
 
 const PJ=[
-{t:'Quarto Terra',c:'Casa Guarajuba',d:'Tons terrosos, madeira e texturas naturais para um quarto de praia acolhedor e sereno.',i:['terra1', 'terra2', 'terra3', 'terra4', 'terra5']},
-{t:'Quarto Mar',c:'Casa Guarajuba',d:'Azuis profundos e madeira quente: um quarto que traz o mar para dentro de casa.',i:['mar1', 'mar2', 'mar3', 'mar4']},
-{t:'Quarto Brisa',c:'Casa Guarajuba',d:'Leve e versátil, com duas opções de layout: camas de solteiro separadas ou cama de casal.',i:['brisa1', 'brisa2', 'brisa3', 'brisa4', 'brisa5', 'brisa6', 'brisa7', 'brisa8']},
-{t:'Sala Viver',c:'Casa Guarajuba',d:'Estar, jantar e cozinha integrados, pensados para receber a família e os amigos.',i:['viver1', 'viver2', 'viver3', 'viver4', 'viver5']},
-{t:'Casa Pituba · Nosso Cantinho',c:'Apartamento',d:'Sala integrada com marcenaria planejada, iluminação acolhedora e cada centímetro bem aproveitado.',i:['pit1', 'pit2', 'pit3', 'pit4', 'pit5', 'pit6', 'pit7', 'pit8']},
-{t:'Studio Paula',c:'Apartamento',d:'Studio compacto com marcenaria verde Jade e Carvalho, cozinha completa e mesa redonda para quatro.',i:['pa_s55', 'pa_s1', 'pa_s3', 'pa_s4', 'pa_s51', 'pa_s7', 'pa_s8', 'pa_s66', 'pa_s2', 'pa_s9']},
-{t:'Quarto Mariana',c:'Quarto infantil',d:'Um quarto delicado e afetivo, em tons rosados, com berço, marcenaria funcional e muito encanto.',i:['mari1', 'mari2', 'mari3', 'mari4', 'mari5', 'mari6', 'mari7']},
-{t:'Banheiro Joana',c:'Apartamento Joana',d:'Banheiro claro e elegante, com bancada, espelho e detalhes em dourado.',i:['ban1', 'ban2', 'ban3', 'ban4', 'ban5', 'ban6', 'ban7']},
+{t:'Quarto Terra',c:'Casa de Praia Guarajuba',d:'Tons terrosos, madeira e texturas naturais para um quarto de praia acolhedor e sereno.',i:['terra1', 'terra2', 'terra3', 'terra4', 'terra5']},
+{t:'Quarto Mar',c:'Casa de Praia Guarajuba',d:'Azuis profundos e madeira quente: um quarto que traz o mar para dentro de casa.',i:['mar1', 'mar2', 'mar3', 'mar4']},
+{t:'Quarto Brisa',c:'Casa de Praia Guarajuba',d:'Leve e versátil, com duas opções de layout: camas de solteiro separadas ou cama de casal.',i:['brisa1', 'brisa2', 'brisa3', 'brisa4', 'brisa5', 'brisa6', 'brisa7', 'brisa8']},
+{t:'Sala Viver',c:'Casa de Praia Guarajuba',d:'Estar, jantar e cozinha integrados, pensados para receber a família e os amigos.',i:['viver1', 'viver2', 'viver3', 'viver4', 'viver5']},
+{t:'Apartamento Aconchego',c:'Apartamentos/Estúdios',d:'Sala integrada com marcenaria planejada, iluminação acolhedora e cada centímetro bem aproveitado.',i:['pit1', 'pit2', 'pit3', 'pit4', 'pit5', 'pit6', 'pit7', 'pit8']},
+{t:'Studio Paula',c:'Apartamentos/Estúdios',d:'Studio compacto com marcenaria verde Jade e Carvalho, cozinha completa e mesa redonda para quatro.',i:['pa_s55', 'pa_s1', 'pa_s3', 'pa_s4', 'pa_s51', 'pa_s7', 'pa_s8', 'pa_s66', 'pa_s2', 'pa_s9']},
+{t:'Quarto Bebê Mariana',c:'Quarto Bebê',d:'Um quarto delicado e afetivo, em tons rosados, com berço, marcenaria funcional e muito encanto.',i:['mari1', 'mari2', 'mari3', 'mari4', 'mari5', 'mari6', 'mari7']},
+{t:'Banheiro Casal',c:'Apartamento Joana',d:'Banheiro claro e elegante, com bancada, espelho e detalhes em dourado.',i:['ban1', 'ban2', 'ban3', 'ban4', 'ban5', 'ban6', 'ban7']},
 {t:'Quarto Joana',c:'Apartamento Joana',d:'Suíte com ripado, closet com penteadeira e portas de vidro com iluminação, em tons claros e madeira.',i:['qj1', 'qj2', 'qj3', 'qj4', 'qj5', 'qj6', 'qj7', 'qj8', 'qj9']},
 {t:'Quarto Júlia',c:'Apartamento Joana',d:'Quarto delicado em tons rosados e nude, com marcenaria planejada e espelho que amplia o espaço.',i:['qju1', 'qju2', 'qju3', 'qju4', 'qju5', 'qju6', 'qju7', 'qju8', 'qju9', 'qju10']},
 {t:'Recepção',c:'Clínica Joana Rabelo',d:'Recepção acolhedora para uma clínica infantil, com curvas suaves e madeira natural.',i:['rec1', 'rec2', 'rec3', 'rec4', 'rec5', 'rec6', 'rec7', 'rec8', 'rec9']},
 {t:'Sala de reunião',c:'Clínica Joana Rabelo',d:'Sala de reunião clara e funcional, com mesa ampla e marcenaria sob medida.',i:['reu1', 'reu2']},
 {t:'Sala Joana',c:'Clínica Joana Rabelo',d:'Sala de atendimento com mesa de mármore, ripados e iluminação suave.',i:['sj1', 'sj2', 'sj3', 'sj4', 'sj5', 'sj6']}];
-let f='Todos';
-const cats=['Todos',...new Set(PJ.map(p=>p.c))];
+const cats=[...new Set(PJ.map(p=>p.c))];
+let f=cats[0];
 const drawF=()=>{$('filt').innerHTML=cats.map(c=>`<button class="${c===f?'on':''}" data-c="${c}">${c}</button>`).join('');
-$('grid').innerHTML=PJ.map((p,k)=>[p,k]).filter(([p])=>f==='Todos'||p.c===f).map(([p,k])=>`<button class="pj" data-k="${k}"><div class="ph"><img src="img/${p.i[0]}.jpg" alt="${p.t}" ></div><h3>${p.t}</h3><p>${p.c} · ${p.i.length} imagens</p></button>`).join('')};
+$('grid').innerHTML=PJ.map((p,k)=>[p,k]).filter(([p])=>p.c===f).map(([p,k])=>`<button class="pj" data-k="${k}"><div class="ph"><img src="img/${p.i[0]}.jpg" alt="${p.t}" ></div><h3>${p.t}</h3><p>${p.c} · ${p.i.length} imagens</p></button>`).join('')};
 drawF();
 $('filt').onclick=e=>{const b=e.target.closest('[data-c]');if(b){f=b.dataset.c;drawF()}};
 const dlg=$('dlg'),car=$('car');let cur=null;
